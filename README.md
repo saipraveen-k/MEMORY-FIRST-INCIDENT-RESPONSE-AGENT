@@ -1,5 +1,7 @@
 # IncidentOS — Memory-First Incident Response Agent
 
+![Demo](docs/demo.gif)
+
 > **"An incident-response agent that remembers what happened last time."**
 
 IncidentOS is an enterprise-grade AI Incident Response system designed to eliminate repeat production outages. Unlike conventional incident bots that analyze every incident in isolation with zero memory of past operational feedback, IncidentOS continuously learns from engineer feedback and historical experiences.
