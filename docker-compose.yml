@@ -90,11 +90,11 @@ services:
     build:
       context: ./incidentos/frontend
       dockerfile: Dockerfile
+      args:
+        NEXT_PUBLIC_API_URL: http://localhost:8000/api
     container_name: incidentos-frontend
     ports:
       - "3000:3000"
-    environment:
-      - NEXT_PUBLIC_API_URL=http://localhost:8000/api
     depends_on:
       - incidentos-backend
     restart: unless-stopped
